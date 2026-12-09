@@ -1,0 +1,4 @@
+{
+  "name": "claude-architect-labs",
+  "postCreateCommand": "bash .devcontainer/setup.sh"
+}
